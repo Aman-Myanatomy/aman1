@@ -1,6 +1,6 @@
 import express from 'express'
 import dotenv from 'dotenv';
-import connectDB from './config/db.js'; ASDASD
+import connectDB from './config/db.js';
 
 dotenv.config();
 connectDB();
@@ -11,7 +11,7 @@ const PORT = 8080;
 app.use(express.json());
 
 app.get('/', (req, res) => {
-  res.send('API is running...');
+  res.send('API is running nvjhvjvgjhvgjvg...');
 });
 
 app.listen(PORT, () => {

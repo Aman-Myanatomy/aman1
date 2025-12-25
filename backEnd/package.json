@@ -1,7 +1,6 @@
 {
   "version": "1.0.0",
   "name": "node-backend",
-  "type": "module",
   "main": "index.js",
   "scripts": {
     "start": "nodemon index.js"
